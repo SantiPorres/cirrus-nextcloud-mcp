@@ -4,7 +4,7 @@ go 1.27.4
 
 require (
 	github.com/ledongthuc/pdf v0.0.0-20261020125853-5e46805f718e
-	github.com/modelcontextprotocol/go-sdk v1.8.0
+	github.com/modelcontextprotocol/go-sdk v1.9.0
 	github.com/xuri/excelize/v2 v2.11.1
 	golang.org/x/image v0.48.0
 )
